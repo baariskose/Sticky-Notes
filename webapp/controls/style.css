@@ -1,0 +1,65 @@
+.smodCenterWrapper {
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 40px; 
+}
+
+.smodStickyNote {
+    width: 340px !important;
+    height: 360px !important;
+    padding: 20px;
+    margin: 0 25px;
+    border-radius: 30px !important;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box !important;
+    overflow: hidden; 
+    position: relative;
+}
+
+
+.smodEditContainer {
+    display: flex;
+    flex-direction: column;
+    flex: 1; 
+    width: 100%;
+    gap: 12px;
+    box-sizing: border-box;
+    overflow: hidden; 
+}
+
+/* TextArea Alanı */
+.smodBodyTextArea {
+    flex: 1; 
+    width: 100% !important;
+    max-height: 230px; 
+}
+
+.smodBodyTextArea .sapMTextAreaInner {
+    height: 100% !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    border: none !important;
+    background: rgba(255, 255, 255, 0.5) !important;
+    border-radius: 12px;
+    padding: 12px;
+    resize: none;
+    font-size: 1.1rem !important;
+}
+
+.smodTitleInput .sapMInputBaseInner {
+    font-size: 1.5rem !important;
+    font-weight: bold;
+    border: none !important;
+    background: transparent !important;
+    padding-left: 5px;
+}
+
+
+.smodNavBtn {
+    margin: 0 10px;
+}

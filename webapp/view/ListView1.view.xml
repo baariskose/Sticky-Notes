@@ -1,0 +1,23 @@
+<mvc:View
+    controllerName="com.smod.ux.stickynotes.stickynote.controller.ListView1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:smod="com.smod.ux.stickynotes.stickynote.controls">
+    <Page title="My Sticky Notes" >
+        <headerContent>
+            <Button icon="sap-icon://add" text="Yeni Not Oluştur" press=".onAddNote" type="Emphasized" />
+        </headerContent>
+        <content>
+            <VBox class="smodCenterWrapper">
+                <HBox alignItems="Center" justifyContent="Center">
+                    <Button icon="sap-icon://navigation-left-arrow"  press=".onPrevNote"  enabled="{navModel>/isPrev}"  class="smodNavBtn" />
+                    <smod:StickyNote  id="mainStickyNote" title="{notesModel>title}" body="{notesModel>body}" color="{notesModel>color}" save=".onNoteSave" />
+                    <Button icon="sap-icon://navigation-right-arrow"  press=".onNextNote"  enabled="{navModel>/isNext}" class="smodNavBtn" />
+                </HBox>
+                <VBox alignItems="Center" class="sapUiMediumMarginTop">
+                    <Title text="{navModel>/currentIndex} / {navModel>/totalCount}"  />
+                </VBox>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>
